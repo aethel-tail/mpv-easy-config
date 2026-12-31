@@ -2,9 +2,9 @@
   {
     "lang": "zh",
     "shard": 0,
-    "pending": 4,
+    "pending": 5,
     "translated": 0,
-    "rejected": 4,
+    "rejected": 5,
     "samples": [
       {
         "name": "hwdec-codecs",
@@ -19,17 +19,21 @@
         "reason": "markers [] != [0]"
       },
       {
-        "name": "hdr-mastering-clip",
+        "name": "tone-mapping-knee-minimum",
         "reason": "markers [] != [0]"
+      },
+      {
+        "name": "lavfi-complex",
+        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,13,12,14,14,15,16] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]"
       }
     ]
   },
   {
     "lang": "ja",
     "shard": 0,
-    "pending": 7,
+    "pending": 6,
     "translated": 0,
-    "rejected": 7,
+    "rejected": 6,
     "samples": [
       {
         "name": "video-margin-ratio-top",
@@ -52,12 +56,8 @@
         "reason": "markers [] != [0]"
       },
       {
-        "name": "tone-mapping-reinhard-contrast",
-        "reason": "markers [1] != [0,1]"
-      },
-      {
-        "name": "video-sync",
-        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10] != [0,1,2,3,4,5,6,7,8,9,10,11]"
+        "name": "lavfi-complex",
+        "reason": "markers [0,1,2,3,4,5,6,9,7,8,10,11,12,13,14,15,16] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]"
       }
     ]
   },
@@ -82,24 +82,24 @@
       },
       {
         "name": "glsl-shaders",
-        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53]"
+        "reason": "unreachable: fetch failed"
       },
       {
-        "name": "tone-mapping-knee-minimum",
+        "name": "tone-mapping-knee-maximum",
         "reason": "markers [] != [0]"
       },
       {
-        "name": "lavfi-complex",
-        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,13,12,14,14,15,16] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]"
+        "name": "background-tile-size",
+        "reason": "markers [] != [0]"
       }
     ]
   },
   {
     "lang": "ja",
     "shard": 1,
-    "pending": 6,
+    "pending": 5,
     "translated": 0,
-    "rejected": 6,
+    "rejected": 5,
     "samples": [
       {
         "name": "loop-file",
@@ -119,20 +119,16 @@
       },
       {
         "name": "glsl-shaders",
-        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53]"
-      },
-      {
-        "name": "lavfi-complex",
-        "reason": "markers [0,1,2,3,4,5,6,9,7,8,10,11,12,13,14,15,16] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]"
+        "reason": "unreachable: fetch failed"
       }
     ]
   },
   {
     "lang": "zh",
     "shard": 2,
-    "pending": 8,
+    "pending": 7,
     "translated": 0,
-    "rejected": 8,
+    "rejected": 7,
     "samples": [
       {
         "name": "ab-loop-a",
@@ -159,11 +155,7 @@
         "reason": "output is not in the target language"
       },
       {
-        "name": "tone-mapping-knee-maximum",
-        "reason": "markers [] != [0]"
-      },
-      {
-        "name": "background-tile-size",
+        "name": "video-sync-max-audio-change",
         "reason": "markers [] != [0]"
       }
     ]
@@ -196,9 +188,9 @@
   {
     "lang": "zh",
     "shard": 3,
-    "pending": 5,
+    "pending": 6,
     "translated": 0,
-    "rejected": 5,
+    "rejected": 6,
     "samples": [
       {
         "name": "pitch",
@@ -217,7 +209,11 @@
         "reason": "output is not in the target language"
       },
       {
-        "name": "video-sync-max-audio-change",
+        "name": "hdr-reference-white",
+        "reason": "markers [0,1,2,2] != [0,1,2]"
+      },
+      {
+        "name": "inverse-tone-mapping",
         "reason": "markers [] != [0]"
       }
     ]
@@ -225,9 +221,9 @@
   {
     "lang": "ja",
     "shard": 3,
-    "pending": 6,
+    "pending": 8,
     "translated": 0,
-    "rejected": 6,
+    "rejected": 8,
     "samples": [
       {
         "name": "pitch",
@@ -252,15 +248,23 @@
       {
         "name": "vulkan-display-display",
         "reason": "markers [1] != [0,1]"
+      },
+      {
+        "name": "target-colorspace-hint-mode",
+        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]"
+      },
+      {
+        "name": "hdr-reference-white",
+        "reason": "markers [0,1,2,2] != [0,1,2]"
       }
     ]
   },
   {
     "lang": "zh",
     "shard": 4,
-    "pending": 6,
+    "pending": 5,
     "translated": 0,
-    "rejected": 6,
+    "rejected": 5,
     "samples": [
       {
         "name": "bluray-key-file",
@@ -268,7 +272,7 @@
       },
       {
         "name": "demuxer-seekable-cache",
-        "reason": "markers [0,1,2,4,3,5,7,6] != [0,1,2,3,4,5,6,7]"
+        "reason": "markers [0,1,2,4,5,7,6] != [0,1,2,3,4,5,6,7]"
       },
       {
         "name": "dscale",
@@ -279,11 +283,7 @@
         "reason": "markers [] != [0,1]"
       },
       {
-        "name": "hdr-reference-white",
-        "reason": "markers [0,1,2,2] != [0,1,2]"
-      },
-      {
-        "name": "inverse-tone-mapping",
+        "name": "tone-mapping-max-boost",
         "reason": "markers [] != [0]"
       }
     ]
@@ -291,9 +291,9 @@
   {
     "lang": "ja",
     "shard": 4,
-    "pending": 8,
+    "pending": 7,
     "translated": 0,
-    "rejected": 8,
+    "rejected": 7,
     "samples": [
       {
         "name": "sub-hdr-peak",
@@ -320,21 +320,17 @@
         "reason": "markers [] != [0,1]"
       },
       {
-        "name": "target-colorspace-hint-mode",
-        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17] != [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]"
-      },
-      {
-        "name": "hdr-reference-white",
-        "reason": "markers [0,1,2,2] != [0,1,2]"
+        "name": "mf-fps",
+        "reason": "markers [] != [0]"
       }
     ]
   },
   {
     "lang": "zh",
     "shard": 5,
-    "pending": 5,
+    "pending": 6,
     "translated": 0,
-    "rejected": 5,
+    "rejected": 6,
     "samples": [
       {
         "name": "deinterlace-field-parity",
@@ -350,20 +346,24 @@
       },
       {
         "name": "dither-size-fruit",
-        "reason": "markers [1,0,2] != [0,1,2]"
+        "reason": "markers [0,2] != [0,1,2]"
       },
       {
-        "name": "tone-mapping-max-boost",
-        "reason": "markers [] != [0]"
+        "name": "background",
+        "reason": "markers [] != [0,1,2,3,4,5]"
+      },
+      {
+        "name": "register",
+        "reason": "markers [1,2,3,4,5,6,7,8,9,10] != [0,1,2,3,4,5,6,7,8,9,10]"
       }
     ]
   },
   {
     "lang": "ja",
     "shard": 5,
-    "pending": 6,
+    "pending": 7,
     "translated": 0,
-    "rejected": 6,
+    "rejected": 7,
     "samples": [
       {
         "name": "keepaspect-window",
@@ -386,8 +386,12 @@
         "reason": "markers [1,0,2] != [0,1,2]"
       },
       {
-        "name": "mf-fps",
-        "reason": "markers [] != [0]"
+        "name": "background",
+        "reason": "markers [] != [0,1,2,3,4,5]"
+      },
+      {
+        "name": "force-media-title",
+        "reason": "markers [0] != [0,1]"
       }
     ]
   },
@@ -423,12 +427,12 @@
         "reason": "markers [1] != [0,1]"
       },
       {
-        "name": "background",
-        "reason": "markers [] != [0,1,2,3,4,5]"
+        "name": "tone-mapping",
+        "reason": "markers [1,0,3,2,4,5,6,7,8,9,10,11,12] != [0,1,2,3,4,5,6,7,8,9,10,11,12]"
       },
       {
-        "name": "register",
-        "reason": "markers [1,2,3,4,5,6,7,8,9,10] != [0,1,2,3,4,5,6,7,8,9,10]"
+        "name": "external-files",
+        "reason": "markers [1,2] != [0,1,2]"
       }
     ]
   },
@@ -456,21 +460,21 @@
         "reason": "markers [0] != [0,1]"
       },
       {
-        "name": "background",
-        "reason": "markers [] != [0,1,2,3,4,5]"
+        "name": "tone-mapping",
+        "reason": "markers [1,0,3,2,4,5,6,7,8,9,10,11,12] != [0,1,2,3,4,5,6,7,8,9,10,11,12]"
       },
       {
-        "name": "force-media-title",
-        "reason": "markers [0] != [0,1]"
+        "name": "external-files",
+        "reason": "markers [1,2] != [0,1,2]"
       }
     ]
   },
   {
     "lang": "zh",
     "shard": 7,
-    "pending": 7,
+    "pending": 6,
     "translated": 0,
-    "rejected": 7,
+    "rejected": 6,
     "samples": [
       {
         "name": "end",
@@ -493,12 +497,8 @@
         "reason": "length ratio 0.24"
       },
       {
-        "name": "tone-mapping",
-        "reason": "markers [1,0,3,2,4,5,6,7,8,9,10,11,12] != [0,1,2,3,4,5,6,7,8,9,10,11,12]"
-      },
-      {
-        "name": "external-files",
-        "reason": "markers [1,2] != [0,1,2]"
+        "name": "hdr-mastering-clip",
+        "reason": "markers [] != [0]"
       }
     ]
   },
@@ -526,12 +526,12 @@
         "reason": "markers [] != [0]"
       },
       {
-        "name": "tone-mapping",
-        "reason": "markers [1,0,3,2,4,5,6,7,8,9,10,11,12] != [0,1,2,3,4,5,6,7,8,9,10,11,12]"
+        "name": "tone-mapping-reinhard-contrast",
+        "reason": "markers [1] != [0,1]"
       },
       {
-        "name": "external-files",
-        "reason": "markers [1,2] != [0,1,2]"
+        "name": "video-sync",
+        "reason": "markers [0,1,2,3,4,5,6,7,8,9,10] != [0,1,2,3,4,5,6,7,8,9,10,11]"
       }
     ]
   }
